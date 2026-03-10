@@ -1,0 +1,61 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #ff9a9e, #fad0c4;
+  text-align: center;
+}
+header{
+  background-color:violet;
+  color: white
+  padding20px;
+}
+.tagline{
+  font-style: italic;
+  color: #ddd;
+}
+product container{
+  background-color: white;
+  width: 360px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 15px;
+}
+.phone{
+  width: 220px;
+  margin: 10px;
+}
+h2{
+  color:violet;
+}
+ul{
+  list-style: none;
+  padding: 0;
+}
+li{
+  margin: 6px;
+  padding: 8px;
+  border-radius: 6px;
+}
+.buy{
+  margin-top: 15px ;
+  padding: 12px 25px;
+background-color: #ff5252;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+.buy:hover{
+  background-color: #e53935;
+}
+footer{
+  margin-top: 20px;
+  color: #333;
+}
+p{
+  color: orange;
+}
+li{
+  color: goldenrod;
+}
